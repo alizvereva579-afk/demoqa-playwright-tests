@@ -12,7 +12,7 @@
 
 ## Установка и запуск
 1. Клонируйте репозиторий:
-   git clone https://github.com/ТВОЙ_НИК/demoqa-tests.git
+   https://github.com/alizvereva579-afk/demoqa-playwright-tests.git
 2. Установите зависимости:
    npm install
 3. Запустите тесты:
